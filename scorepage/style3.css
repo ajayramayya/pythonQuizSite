@@ -46,3 +46,16 @@
     border-radius: 15px;
     height: 3vh;
 }
+
+.flexButton{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+.custom-button{
+    background-color: transparent;
+    color: white;
+    border: none;
+    margin-top: 20px;
+}

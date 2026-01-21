@@ -12,3 +12,8 @@ showColor.style.width=`${num}vw`;
 // console.log(score);
 // console.log(num);
 localStorage.removeItem("userScore");
+
+
+function goBack(){
+    window.location="../index.html";
+}
