@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+
+
+
+
+<head>
+    <link rel="stylesheet" href="style.css"/>
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js" integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8shuf57BaghqFfPlYxofvL8/KUEfYiJOMMV+rV" crossorigin="anonymous"></script>
+</head>
+
+
+
+
+<body>
+    <div class="quiz-background-color">
+        <div class="welcome-page">
+            <h1 class="mb-4">🐍 Welcome to Python Quiz Master!</h1>
+            <p class="lead mb-3">
+                Hey Pythonista! 👋 Challenge yourself with fun quizzes on variables, loops, functions, OOP, and more.<br>
+                How well do you really know Python?
+            </p>
+            <p class="mb-4">
+                Test your Python skills with fun, bite-sized quizzes!<br>
+                From beginner basics to pro-level topics like decorators and async.
+            </p>
+            <button class="btn-outline" onclick="startQuiz()">Start Quiz</button>
+        </div>
+    </div>
+    <script>
+        function startQuiz() {
+            localStorage.removeItem("userScore");
+            window.location.href = "quiz/quizpage.html";
+        }
+    </script>
+</body>
+</html>

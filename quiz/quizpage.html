@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="style2.css"/>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+</head>
+<body class="body-style">
+    <div class="questions-container" id="add-container">
+        <h3 class="mb-3" id="timer">7:00</h3>
+        <h4 class="questions-completed"><span id="noOfQuestions">0 Question</span> completed out of 10</h4>
+        <div class="questions-options">
+            <p class="m-3" id="questionId"></p>
+            <form id="form">
+                <ul class="options-style">
+                <li class="m-2">
+                    <input type="radio"  class="mr-1" name="options" id="options-1">
+                    <label for="options-1" id="label-1"></label>
+                </li>
+                <li class="m-2">
+                    <input type="radio" class="mr-1" name="options" id="options-2">
+                    <label for="options-2" id="label-2">Constructor</label>
+                </li>
+                <li class="m-2">
+                    <input type="radio"  class="mr-1" name="options" id="options-3">
+                    <label for="options-3" id="label-3"></label>
+                </li>
+                <li class="m-2">
+                    <input type="radio"  class="mr-1" name="options" id="options-4">
+                    <label for="options-4" id="label-4"></label>
+                </li>
+            </ul>
+            <button type="submit" class="ml-3 btn-outline2 mb-3">Submit</button>
+            <p class="ml-3 error-msg d-none" id="displayError">please select an option</p>
+            </form>
+        </div>
+    </div>
+    <script  src="action.js"></script>
+</body>
+</html>

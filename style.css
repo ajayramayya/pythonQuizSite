@@ -1,0 +1,48 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #0a0a0a;
+    color: white;
+    margin: 0; /* Important: remove default body margin */
+}
+
+
+.quiz-background-color {
+    background-color: #0a0a0a;
+    height: 88vh;
+    padding: 30px;
+    /* Flex centering for the child */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;    /* Vertical center */
+    align-items: center;        /* Horizontal center - THIS WAS MISSING! */
+}
+
+
+
+
+.welcome-page {
+    text-align: center;
+    padding: 20px;
+    font-size: 1.1rem;
+}
+
+
+
+
+.btn-outline {
+    border: 1px solid white;
+    background-color: transparent;
+    padding: 12px 50px;
+    color: white;
+    cursor: pointer;
+    margin-top: 20px;
+    font-size: 1.2rem;
+    transition: background-color 0.3s;
+}
+
+
+
+
+.btn-outline:hover {
+    background-color: #ffffff18;
+}

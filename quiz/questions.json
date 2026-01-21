@@ -1,0 +1,554 @@
+[
+  {
+    "question": "What is the output of print(3 == 3.0)?",
+    "options": ["True", "False", "Error", "None"],
+    "answer": "True",
+    "explanation": "Python considers 3 and 3.0 equal in value."
+  },
+  {
+    "question": "Which data type is immutable?",
+    "options": ["List", "Dictionary", "Set", "Tuple"],
+    "answer": "Tuple",
+    "explanation": "Tuples cannot be changed after creation."
+  },
+  {
+    "question": "How do you create an empty set?",
+    "options": ["{}", "set()", "[]", "()"],
+    "answer": "set()",
+    "explanation": "{} creates an empty dictionary, not a set."
+  },
+  {
+    "question": "What does 'python'[1:4] return?",
+    "options": ["pyt", "yth", "ytho", "pyth"],
+    "answer": "yth",
+    "explanation": "Slicing from index 1 to 3 (4 not included)."
+  },
+  {
+    "question": "What is the output of [1, 2, 3] * 2?",
+    "options": ["[1, 2, 3, 1, 2, 3]", "[2, 4, 6]", "Error", "[3, 6]"],
+    "answer": "[1, 2, 3, 1, 2, 3]",
+    "explanation": "List multiplication repeats the list."
+  },
+  {
+    "question": "How to remove an item from a list by value?",
+    "options": ["list.delete(item)", "list.remove(item)", "del list[item]", "list.pop(item)"],
+    "answer": "list.remove(item)",
+    "explanation": "remove() deletes the first occurrence by value."
+  },
+  {
+    "question": "What does dict.get('key', 'default') do?",
+    "options": ["Returns value or default if key missing", "Raises error if key missing", "Adds key if missing", "Deletes key"],
+    "answer": "Returns value or default if key missing",
+    "explanation": "Safe way to access dictionary keys."
+  },
+  {
+    "question": "Which loop is guaranteed to run at least once?",
+    "options": ["for", "while", "Both", "None"],
+    "answer": "None",
+    "explanation": "Both can skip if condition is false from start."
+  },
+  {
+    "question": "What keyword skips the rest of the loop and goes to next iteration?",
+    "options": ["break", "continue", "pass", "return"],
+    "answer": "continue",
+    "explanation": "continue jumps to the next loop cycle."
+  },
+  {
+    "question": "How to define a default parameter in a function?",
+    "options": ["def func(a=5):", "def func(a): a=5", "def func(a default 5):", "None"],
+    "answer": "def func(a=5):",
+    "explanation": "Default values are set in function definition."
+  },
+  {
+    "question": "What are *args used for?",
+    "options": ["Fixed arguments", "Variable positional arguments", "Keyword arguments", "Default values"],
+    "answer": "Variable positional arguments",
+    "explanation": "*args collects extra positional args into a tuple."
+  },
+  {
+    "question": "What are **kwargs used for?",
+    "options": ["Positional args", "Variable keyword arguments", "Default args", "All args"],
+    "answer": "Variable keyword arguments",
+    "explanation": "**kwargs collects extra keyword args into a dict."
+  },
+  {
+    "question": "What is a decorator?",
+    "options": ["Function that modifies another function", "Class modifier", "Variable wrapper", "Loop wrapper"],
+    "answer": "Function that modifies another function",
+    "explanation": "Decorators use @syntax to wrap functions."
+  },
+  {
+    "question": "What does @staticmethod do?",
+    "options": ["No access to self or cls", "Access to self only", "Access to cls only", "Makes function private"],
+    "answer": "No access to self or cls",
+    "explanation": "Static methods don't receive instance or class."
+  },
+  {
+    "question": "What is multiple inheritance?",
+    "options": ["Class inherits from one parent", "Class inherits from multiple parents", "Method overriding", "Interface implementation"],
+    "answer": "Class inherits from multiple parents",
+    "explanation": "class Child(Parent1, Parent2):"
+  },
+  {
+    "question": "What does super() do?",
+    "options": ["Calls parent class method", "Creates superclass", "Returns parent object", "Calls static method"],
+    "answer": "Calls parent class method",
+    "explanation": "Used to access inherited methods."
+  },
+  {
+    "question": "Which block runs regardless of exception?",
+    "options": ["try", "except", "finally", "else"],
+    "answer": "finally",
+    "explanation": "finally always executes (cleanup code)."
+  },
+  {
+    "question": "How to raise a custom exception?",
+    "options": ["throw Error()", "raise ValueError('msg')", "error('msg')", "exception('msg')"],
+    "answer": "raise ValueError('msg')",
+    "explanation": "Use raise with built-in or custom exception."
+  },
+  {
+    "question": "How to open a file for appending?",
+    "options": ["open('file', 'w')", "open('file', 'a')", "open('file', 'r')", "open('file', 'x')"],
+    "answer": "open('file', 'a')",
+    "explanation": "'a' mode opens for appending."
+  },
+  {
+    "question": "What does with open('file.txt') as f: do?",
+    "options": ["Manually close file", "Automatically close file", "Read only", "Write only"],
+    "answer": "Automatically close file",
+    "explanation": "Context manager handles file closing."
+  },
+  {
+    "question": "How to import only specific function from a module?",
+    "options": ["import func from module", "from module import func", "import module.func", "use module.func"],
+    "answer": "from module import func",
+    "explanation": "Selective import using from."
+  },
+  {
+    "question": "What is __name__ == '__main__' used for?",
+    "options": ["Run code only when file is executed directly", "Define main function", "Import guard", "Both 1 and 3"],
+    "answer": "Both 1 and 3",
+    "explanation": "Prevents code from running on import."
+  },
+  {
+    "question": "What does list comprehension [x*2 for x in range(5)] create?",
+    "options": ["[0, 2, 4, 6, 8]", "[0, 1, 2, 3, 4]", "[2, 4, 6, 8, 10]", "Error"],
+    "answer": "[0, 2, 4, 6, 8]",
+    "explanation": "Doubles each number in range."
+  },
+  {
+    "question": "What is a generator expression?",
+    "options": ["(x for x in range(10))", "[x for x in range(10)]", "{x for x in range(10)}", "None"],
+    "answer": "(x for x in range(10))",
+    "explanation": "Parentheses create lazy generator."
+  },
+  {
+    "question": "What does yield do in a function?",
+    "options": ["Returns and ends function", "Pauses and returns value", "Loops forever", "Raises error"],
+    "answer": "Pauses and returns value",
+    "explanation": "Makes function a generator."
+  },
+  {
+    "question": "What does filter(lambda x: x > 5, [1,6,3,8]) return?",
+    "options": ["Iterator of numbers >5", "List [6,8]", "Error", "None"],
+    "answer": "Iterator of numbers >5",
+    "explanation": "filter returns iterator; use list() to see values."
+  },
+  {
+    "question": "What does map(lambda x: x**2, [1,2,3]) return?",
+    "options": ["Iterator of squares", "List [1,4,9]", "Error", "None"],
+    "answer": "Iterator of squares",
+    "explanation": "map applies function to each item."
+  },
+  {
+    "question": "What does zip([1,2], ['a','b']) create?",
+    "options": ["[(1,'a'), (2,'b')]", "[1'a', 2'b']", "Error", "Dictionary"],
+    "answer": "[(1,'a'), (2,'b')]",
+    "explanation": "zip pairs elements from iterables."
+  },
+  {
+    "question": "What does enumerate(['a','b','c']) return?",
+    "options": ["Index and value pairs", "Just values", "Just indices", "Error"],
+    "answer": "Index and value pairs",
+    "explanation": "e.g., (0,'a'), (1,'b'), (2,'c')"
+  },
+  {
+    "question": "Which is correct f-string formatting?",
+    "options": ["f'Value: {var}'", "'Value: {}'.format(var)", "Both", "None"],
+    "answer": "Both",
+    "explanation": "f-strings (Python 3.6+) and .format() both work."
+  },
+  {
+    "question": "What is the output of print(bool(''))?",
+    "options": ["True", "False", "Error", "None"],
+    "answer": "False",
+    "explanation": "Empty string is falsy."
+  },
+  {
+    "question": "What does sorted([3,1,4,1,5], reverse=True) return?",
+    "options": ["[5,4,3,1,1]", "[1,1,3,4,5]", "Error", "None"],
+    "answer": "[5,4,3,1,1]",
+    "explanation": "sorted() returns new list, reverse=True descending."
+  },
+  {
+    "question": "How to merge two dictionaries in Python 3.9+?",
+    "options": ["dict1 + dict2", "dict1 | dict2", "dict1.merge(dict2)", "Both 2"],
+    "answer": "dict1 | dict2",
+    "explanation": "| operator merges dictionaries."
+  },
+  {
+    "question": "What is a closure?",
+    "options": ["Function inside function with access to outer scope", "Class inside class", "Lambda function", "Decorator"],
+    "answer": "Function inside function with access to outer scope",
+    "explanation": "Inner function remembers outer variables."
+  },
+  {
+    "question": "What does globals() return?",
+    "options": ["Dictionary of global variables", "List of functions", "Current module", "Error"],
+    "answer": "Dictionary of global variables",
+    "explanation": "Access/modify global scope."
+  },
+  {
+    "question": "What is the walrus operator := used for?",
+    "options": ["Assignment expression", "Comparison", "Bitwise OR", "None"],
+    "answer": "Assignment expression",
+    "explanation": "Assign and use value in same expression (Python 3.8+)."
+  },
+  {
+    "question": "How to make a shallow copy of a list?",
+    "options": ["list.copy()", "list[:]", "copy.copy(list)", "All of above"],
+    "answer": "All of above",
+    "explanation": "Multiple ways to shallow copy."
+  },
+  {
+    "question": "What module provides deepcopy?",
+    "options": ["copy", "deepcopy", "clone", "shallow"],
+    "answer": "copy",
+    "explanation": "import copy; copy.deepcopy(obj)"
+  },
+  {
+    "question": "What is PEP 20 also known as?",
+    "options": ["Zen of Python", "Style Guide", "Type Hints", "Packaging"],
+    "answer": "Zen of Python",
+    "explanation": "import this prints it."
+  },
+  {
+    "question": "What does assert do?",
+    "options": ["Raises AssertionError if condition false", "Prints message", "Logs error", "Stops program always"],
+    "answer": "Raises AssertionError if condition false",
+    "explanation": "Used for debugging."
+  },
+  {
+    "question": "How to check if a variable is of certain type?",
+    "options": ["type(var) == int", "isinstance(var, int)", "Both", "var.is_type(int)"],
+    "answer": "Both",
+    "explanation": "isinstance is preferred (handles inheritance)."
+  },
+  {
+    "question": "What is the output of 'a' in {'a':1, 'b':2}?",
+    "options": ["True", "False", "Error", "1"],
+    "answer": "True",
+    "explanation": "'in' checks keys by default."
+  },
+  {
+    "question": "What does any([False, True, False]) return?",
+    "options": ["True", "False", "Error", "None"],
+    "answer": "True",
+    "explanation": "Returns True if any item is truthy."
+  },
+  {
+    "question": "What does all([1, 2, 3]) return?",
+    "options": ["True", "False", "Error", "6"],
+    "answer": "True",
+    "explanation": "Returns True if all items are truthy."
+  },
+  {
+    "question": "How to get keys of a dictionary?",
+    "options": ["dict.keys()", "dict.values()", "dict.items()", "dict.get_keys()"],
+    "answer": "dict.keys()",
+    "explanation": "Returns view of keys."
+  },
+  {
+    "question": "What is the difference between == and is?",
+    "options": ["== checks value, is checks identity", "== checks identity, is checks value", "Same thing", "No difference"],
+    "answer": "== checks value, is checks identity",
+    "explanation": "is checks if same object in memory."
+  },
+  {
+    "question": "What is a virtual environment used for?",
+    "options": ["Isolate project dependencies", "Run Python faster", "Debug code", "Deploy apps"],
+    "answer": "Isolate project dependencies",
+    "explanation": "Keeps packages separate per project."
+  },
+  {
+    "question": "How to install packages in virtual environment?",
+    "options": ["pip install package", "python install package", "venv install package", "All"],
+    "answer": "pip install package",
+    "explanation": "pip is the package installer."
+  },
+  {
+    "question": "What is __str__ method used for?",
+    "options": ["String representation for users", "Official representation", "Debugging", "Hashing"],
+    "answer": "String representation for users",
+    "explanation": "Called by print() and str()."
+  },
+  {
+    "question": "What is __repr__ method used for?",
+    "options": ["Official string representation (for developers)", "User-friendly string", "Both", "None"],
+    "answer": "Official string representation (for developers)",
+    "explanation": "Should be unambiguous, ideally eval-able."
+  },
+  {
+    "question": "What does @classmethod decorator do?",
+    "options": ["Receives class as first argument", "Receives instance as first argument", "No arguments", "Static method"],
+    "answer": "Receives class as first argument",
+    "explanation": "cls parameter instead of self."
+  },
+  {
+    "question": "Can you modify a tuple?",
+    "options": ["Yes", "No", "Only if mutable objects inside", "Never"],
+    "answer": "No",
+    "explanation": "Tuples are immutable."
+  },
+  {
+    "question": "What is the output of print(10 / 3)?",
+    "options": ["3.333...", "3", "Error", "3.0"],
+    "answer": "3.333...",
+    "explanation": "/ always returns float in Python 3."
+  },
+  {
+    "question": "What is floor division?",
+    "options": ["//", "/", "%", "**"],
+    "answer": "//",
+    "explanation": "10 // 3 = 3 (rounds down)."
+  },
+  {
+    "question": "How to format a float to 2 decimal places?",
+    "options": ["f'{value:.2f}'", "round(value, 2)", "Both", "None"],
+    "answer": "Both",
+    "explanation": "Multiple ways to format floats."
+  },
+  {
+    "question": "What does random.choice([1,2,3]) do?",
+    "options": ["Returns random item", "Shuffles list", "Sorts randomly", "Error"],
+    "answer": "Returns random item",
+    "explanation": "Need import random first."
+  },
+  {
+    "question": "What is the purpose of __del__ method?",
+    "options": ["Called when object is destroyed", "Constructor", "String representation", "Copy method"],
+    "answer": "Called when object is destroyed",
+    "explanation": "Destructor method."
+  },
+  {
+    "question": "How to make a class iterable?",
+    "options": ["Implement __iter__ and __next__", "__iter__ only", "__next__ only", "No need"],
+    "answer": "Implement __iter__ and __next__",
+    "explanation": "Defines iterator protocol."
+  },
+  {
+    "question": "What is a metaclass?",
+    "options": ["Class of a class", "Superclass", "Abstract class", "Interface"],
+    "answer": "Class of a class",
+    "explanation": "Controls class creation (advanced)."
+  },
+  {
+    "question": "What does json.loads() do?",
+    "options": ["String to Python object", "Python object to string", "File to object", "None"],
+    "answer": "String to Python object",
+    "explanation": "Deserializes JSON string."
+  },
+  {
+    "question": "What does json.dumps() do?",
+    "options": ["Python object to JSON string", "String to object", "Save to file", "Load from file"],
+    "answer": "Python object to JSON string",
+    "explanation": "Serializes to JSON."
+  },
+  {
+    "question": "How to read JSON from a file?",
+    "options": ["json.load(file)", "json.loads(file.read())", "Both", "json.read(file)"],
+    "answer": "Both",
+    "explanation": "load() for file object, loads() for string."
+  },
+  {
+    "question": "What is the output of 'hello'.replace('l', 'z', 1)?",
+    "options": ["hezlo", "hezzo", "hezzlo", "hello"],
+    "answer": "hezlo",
+    "explanation": "Third argument limits replacements."
+  },
+  {
+    "question": "What does str.split() do without arguments?",
+    "options": ["Splits on whitespace", "Splits on comma", "Splits on newline", "No split"],
+    "answer": "Splits on whitespace",
+    "explanation": "Default separator is whitespace."
+  },
+  {
+    "question": "How to check if string contains substring?",
+    "options": ["'sub' in string", "string.contains('sub')", "string.find('sub') != -1", "All except 2"],
+    "answer": "All except 2",
+    "explanation": "Python strings don't have .contains()"
+  },
+  {
+    "question": "What is the output of max('hello')?",
+    "options": ["o", "h", "l", "Error"],
+    "answer": "o",
+    "explanation": "max() on string returns highest character (alphabetically)."
+  },
+  {
+    "question": "How to reverse a string?",
+    "options": ["string[::-1]", "reversed(string)", "string.reverse()", "Both 1 and 2"],
+    "answer": "Both 1 and 2",
+    "explanation": "Slicing or reversed() function."
+  },
+  {
+    "question": "What does os.path.join('a', 'b', 'c') return?",
+    "options": ["Platform-specific 'a/b/c' or 'a\\b\\c'", "'abc'", "Error", "List"],
+    "answer": "Platform-specific 'a/b/c' or 'a\\b\\c'",
+    "explanation": "Safe way to build paths."
+  },
+  {
+    "question": "What module handles dates and times?",
+    "options": ["time", "datetime", "date", "Both 1 and 2"],
+    "answer": "Both 1 and 2",
+    "explanation": "datetime is more feature-rich."
+  },
+  {
+    "question": "What is type hinting?",
+    "options": ["Optional type annotations", "Required types", "Runtime checking", "Compilation"],
+    "answer": "Optional type annotations",
+    "explanation": "Helps tools like mypy, doesn't affect runtime."
+  },
+  {
+    "question": "How to add type hint for list of integers?",
+    "options": ["List[int]", "list[int]", "Both", "int[]"],
+    "answer": "Both",
+    "explanation": "from typing import List or lowercase in 3.9+."
+  },
+  {
+    "question": "What is the GIL in Python?",
+    "options": ["Global Interpreter Lock", "Graphics Interface Library", "General Input Loop", "None"],
+    "answer": "Global Interpreter Lock",
+    "explanation": "Limits true multithreading in CPython."
+  },
+  {
+    "question": "Which is faster for I/O operations?",
+    "options": ["Multithreading", "Multiprocessing", "Asyncio", "Depends"],
+    "answer": "Depends",
+    "explanation": "Asyncio best for I/O-bound, multiprocessing for CPU-bound."
+  },
+  {
+    "question": "What does async/await do?",
+    "options": ["Asynchronous programming", "Multithreading", "Multiprocessing", "None"],
+    "answer": "Asynchronous programming",
+    "explanation": "Allows concurrent I/O without threads."
+  },
+  {
+    "question": "What is pip?",
+    "options": ["Package installer for Python", "Python interpreter", "Performance tool", "Debugger"],
+    "answer": "Package installer for Python",
+    "explanation": "Installs packages from PyPI."
+  },
+  {
+    "question": "What is PyPI?",
+    "options": ["Python Package Index", "Python Performance Inspector", "Public Python Interface", "None"],
+    "answer": "Python Package Index",
+    "explanation": "Repository of Python packages."
+  },
+  {
+    "question": "How to freeze requirements?",
+    "options": ["pip freeze > requirements.txt", "pip list > req.txt", "pip export", "All"],
+    "answer": "pip freeze > requirements.txt",
+    "explanation": "Saves exact versions of installed packages."
+  },
+  {
+    "question": "What is a virtualenv?",
+    "options": ["Isolated Python environment", "Cloud environment", "Testing tool", "None"],
+    "answer": "Isolated Python environment",
+    "explanation": "Same as virtual environment."
+  },
+  {
+    "question": "What does venv module do?",
+    "options": ["Creates virtual environments", "Manages packages", "Runs scripts", "All"],
+    "answer": "Creates virtual environments",
+    "explanation": "Built-in since Python 3.3."
+  },
+  {
+    "question": "What is the output of dir() with no arguments?",
+    "options": ["List of names in current scope", "Current directory files", "Error", "None"],
+    "answer": "List of names in current scope",
+    "explanation": "Shows variables, functions, etc."
+  },
+  {
+    "question": "What does help() function do?",
+    "options": ["Shows documentation", "Prints help message", "Both", "None"],
+    "answer": "Both",
+    "explanation": "Interactive help or doc for object."
+  },
+  {
+    "question": "What is an Easter egg in Python?",
+    "options": ["import this", "import antigravity", "Both", "None"],
+    "answer": "Both",
+    "explanation": "import this → Zen of Python; antigravity → xkcd comic."
+  },
+    {
+    "question": "What is the output of print(float('inf') > 999999)?",
+    "options": ["True", "False", "Error", "None"],
+    "answer": "True",
+    "explanation": "float('inf') represents infinity, which is greater than any finite number."
+  },
+  {
+    "question": "Which of the following creates a deep copy?",
+    "options": ["list[:]", "copy.copy(obj)", "copy.deepcopy(obj)", "list.copy()"],
+    "answer": "copy.deepcopy(obj)",
+    "explanation": "deepcopy recursively copies nested objects; others are shallow."
+  },
+  {
+    "question": "What does the 'is' operator check?",
+    "options": ["Value equality", "Object identity", "Type equality", "Both value and type"],
+    "answer": "Object identity",
+    "explanation": "Checks if two variables refer to the same object in memory."
+  },
+  {
+    "question": "What is the output of bool(0j)?",
+    "options": ["True", "False", "Error", "None"],
+    "answer": "False",
+    "explanation": "Complex zero (0j) is falsy in Python."
+  },
+  {
+    "question": "How to get the memory address of an object?",
+    "options": ["id(obj)", "address(obj)", "obj.id()", "memory(obj)"],
+    "answer": "id(obj)",
+    "explanation": "id() returns the object's memory address."
+  },
+  {
+    "question": "What does the 'elif' keyword stand for?",
+    "options": ["else if", "else elif", "else for", "No meaning"],
+    "answer": "else if",
+    "explanation": "Short for 'else if' – used in conditional chains."
+  },
+  {
+    "question": "Which method is called when using 'in' with a custom class?",
+    "options": ["__in__", "__contains__", "__has__", "__member__"],
+    "answer": "__contains__",
+    "explanation": "Implement __contains__ to support 'item in obj' syntax."
+  },
+  {
+    "question": "What is the default encoding for open() in Python 3?",
+    "options": ["UTF-8", "ASCII", "Latin-1", "Platform-dependent"],
+    "answer": "UTF-8",
+    "explanation": "Python 3 defaults to UTF-8 encoding on most systems."
+  },
+  {
+    "question": "What does the 'nonlocal' keyword do?",
+    "options": ["Accesses global variable", "Accesses variable in enclosing function", "Creates local variable", "Deletes variable"],
+    "answer": "Accesses variable in enclosing function",
+    "explanation": "Used in nested functions to modify outer (non-global) scope variables."
+  },
+  {
+    "question": "What is the output of print([1,2,3] < [1,2,4])?",
+    "options": ["True", "False", "Error", "None"],
+    "answer": "True",
+    "explanation": "Lists are compared lexicographically; at first difference, 3 < 4 → True."
+  }
+]
